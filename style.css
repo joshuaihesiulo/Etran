@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: var(--font-main);
 }
 
 :root{
@@ -31,3 +32,40 @@
     --box-shadow: 8px 16px rgba(0,0,0,0.4);
     --transition: 0.3s ease;
 }
+                  /* SIDEBAR */
+
+.container{
+    display: flex;
+    flex-grow: 1;
+    min-height: 100vh;
+
+}
+
+.sidebar{
+    padding: 50px;
+    width: 45%;
+    background: var(--color-bg2);
+}
+
+.sidebar-title{
+    color: var(--color-bg1);
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    left: 20px;
+    top: -5px;
+}
+
+.sidebar-header-btn{
+    padding: 15px;
+    border-radius: 5px;
+    background: var(--color-btn1);
+    position: relative;
+    right: -350px;
+    cursor: pointer;
+    font-size: 15px;
+}
+/* .content{
+    width: 55%;
+    background: red;
+} */
