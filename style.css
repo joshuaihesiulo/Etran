@@ -5,10 +5,29 @@
 }
 
 :root{
-    --color-bg1: #FFFFFF ;
+
+             /* COLOURS */
+    --color-bg1: #FFFFFF;
     --color-bg2: #394508;
-    --color-btn: #619111;
-    --color-text: #000000 ;
-    --color-surface:  ;
-    --color-border:  ;
+    --color-btn1: #D2FD9C;
+    --color-btn2: #619111;
+    --color-btn3: #77912A;
+    --color-surface: #5D5D5D;
+    --color-text: #000000;
+
+          /* SPACING */
+    --space-xsm: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-l: 32px;
+    --space-xl: 64px;
+
+          /* FONTS */
+    --font-main: 'Manrope, 'Times New Roman', 'serif;
+    --font-ui: 'Segoe UI','Arial', 'sans-serif';
+
+    /* Other */
+    --radius: 6px;
+    --box-shadow: 8px 16px rgba(0,0,0,0.4);
+    --transition: 0.3s ease;
 }
