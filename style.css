@@ -24,7 +24,7 @@
     --space-xl: 64px;
 
           /* FONTS */
-    --font-main: 'Manrope, 'Times New Roman', 'serif;
+    --font-main: 'Manrope', 'Times New Roman';
     --font-ui: 'Segoe UI','Arial', 'sans-serif';
 
     /* Other */
@@ -38,7 +38,6 @@
     display: flex;
     flex-grow: 1;
     min-height: 100vh;
-
 }
 
 .sidebar{
@@ -47,7 +46,7 @@
     background: var(--color-bg2);
 }
 
-.sidebar-title{
+.sidebar-header-title{
     color: var(--color-bg1);
     font-size: 20px;
     font-weight: bold;
@@ -64,8 +63,89 @@
     right: -350px;
     cursor: pointer;
     font-size: 15px;
+    transition: var(--transition);
 }
-/* .content{
-    width: 55%;
-    background: red;
-} */
+
+.sidebar-header-btn:hover{
+    transition: var(--transition);
+    background: var(--color-btn2);
+}
+
+.sidebar-header-btn:active{
+    transition: var(--transition);
+    transform: scale(1.1);
+}
+
+.sidebar-content-title{
+    font-size: 40px;
+    font-weight: 400;
+    margin-top: 50px;
+    color: var(--color-bg1);
+}
+
+.simple{
+    color: var(--color-btn1);
+}
+
+.sidebar-content-eyebrow{
+    color: var(--color-bg1);
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.sidebar-content-tagline{
+    color: var(--color-btn1);
+    margin-top: 70px;
+    font-size: 15px;
+}
+
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.card{
+    margin-top: 20px;
+    padding: 36px 28px;
+    border-radius: 6px;
+    background: var(--color-btn2);
+    box-shadow: 0 8px 16px var(--color-text);
+    transition: var(--transition);
+}
+
+.card-eyebrow{
+   margin-top: 10px;
+   font-weight: 700;
+   font-size: 20px;
+}
+
+.card:hover{
+    background: var(--color-bg1);
+    transform: scale(0.95);
+    box-shadow: 0 4px 8px var(--color-text);
+    transition: var(--transition);
+}
+.nav-bar{
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+}
+
+.nav-bar a{
+    color: var(--color-btn1);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-bar li{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
