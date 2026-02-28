@@ -24,6 +24,7 @@
     --space-xl: 64px;
 
           /* FONTS */
+    --font-main: 'Manrope, 'Times New Roman', 'serif;
     --font-main: 'Manrope', 'Times New Roman';
     --font-ui: 'Segoe UI','Arial', 'sans-serif';
 
@@ -38,6 +39,7 @@
     display: flex;
     flex-grow: 1;
     min-height: 100vh;
+
 }
 
 .sidebar{
@@ -74,6 +76,7 @@
 .sidebar-header-btn:active{
     transition: var(--transition);
     transform: scale(1.1);
+    background: var(--color-bg1);
 }
 
 .sidebar-content-title{
@@ -98,6 +101,10 @@
     margin-top: 70px;
     font-size: 15px;
 }
+/* .content{
+    width: 55%;
+    background: red;
+} */
 
 .card-grid{
     display: grid;
@@ -127,6 +134,10 @@
     transform: scale(0.95);
     box-shadow: 0 4px 8px var(--color-text);
     transition: var(--transition);
+}
+
+.card:active{
+    transform: scale(1.05);
 }
 .nav-bar{
     display: flex;
