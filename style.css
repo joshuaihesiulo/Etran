@@ -44,7 +44,7 @@
 
 .sidebar{
     padding: 50px;
-    width: 40%;
+    width: 35%;
     background: var(--color-bg2);
 }
                                
@@ -173,13 +173,13 @@
 
 .content{
     padding: 60px;
-    width: 60%;
+    width: 65%;
 }
 
 .content-img{
     border-radius: 20px;
     width: 100%;
-    height: 60%;
+    height: 50%;
 }
 
 .floating-badges{
@@ -232,4 +232,74 @@
     position: relative;
     top: -300px;
     left: 150px;
+}
+
+/* SPONSORS */
+
+.sponsor-title{
+    margin-top: -150px;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--color-text);
+    display: flex;
+    justify-content: center;
+}
+
+.productivity{
+    font-size: 22px;
+    font-weight: 500;
+    margin-left: 310px;
+}
+
+.sponsor-icon{
+    margin-top: 85px;
+}
+
+.sponsor-name{
+    margin-left: 50px;
+    margin-top: -30px;
+    font-size: 18px;
+    color: var(--color-btn3);
+}
+
+.icon2{
+    position: relative;
+    left: 160px;
+    bottom: 110px;
+}
+
+.icon3{
+    position: relative;
+    left: 320px;
+    bottom: 218px;
+}
+
+.icon4{
+    position: relative;
+    left: 480px;
+    bottom: 325px;
+}
+
+.icon5{
+    position: relative;
+    left: 635px;
+    bottom: 430px;
+}
+
+.name2{
+    font-weight: 700;
+    position: relative;
+    left: -10px;
+}
+
+.name3{
+    font-weight: 700;
+    position: relative;
+    left: -10px;
+}
+
+.name5{
+    font-weight: 900;
+    position: relative;
+    left: -10px;
 }
