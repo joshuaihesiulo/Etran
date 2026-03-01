@@ -64,7 +64,7 @@
     border-radius: 5px;
     background: var(--color-btn1);
     position: relative;
-    right: -280px;
+    right: -180px;
     cursor: pointer;
     font-size: 15px;
     transition: var(--transition);
@@ -117,7 +117,7 @@
 .card{
     margin-top: 20px;
     margin-left: -10px;
-    padding: 26px 18px;
+    padding: 16px 8px;
     border-radius: 6px;
     background: var(--color-btn2);
     box-shadow: 0 8px 16px var(--color-text);
@@ -127,7 +127,7 @@
 .card-eyebrow{
    margin-top: 10px;
    font-weight: 400;
-   font-size: 20px;
+   font-size: 17px;
    margin-left: 15px;
 }
 
@@ -214,7 +214,7 @@
 }
 
 .badge1{
-    width: 28%;
+    width: 32%;
     position: relative;
     top: -450px;
     left: 10px;
@@ -223,12 +223,12 @@
 .badge2{
     width: 28%;
     position: relative;
-    top: -600px;
+    top: -550px;
     left: 500px;
 }
 
 .badge3{
-    width: 32%;
+    width: 36%;
     position: relative;
     top: -300px;
     left: 150px;
